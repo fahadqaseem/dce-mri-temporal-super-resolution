@@ -1,0 +1,10 @@
+# Minimal dependencies for the public dataset, DICOM, and baseline utilities.
+# The historical training engine also used internal companion modules that are
+# not included in this partial research snapshot.
+monai==1.4.0
+numpy==1.26.4
+pandas==2.2.3
+pydicom==3.0.1
+torch==2.7.0
+torchmanager==1.4.1
+tqdm==4.67.1

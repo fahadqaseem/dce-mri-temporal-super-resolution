@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dce-mri-temporal-super-resolution"
+version = "0.1.0"
+description = "Research utilities for diffusion-based breast DCE-MRI temporal super-resolution"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "monai==1.4.0",
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "pydicom==3.0.1",
+    "torch==2.7.0",
+    "torchmanager==1.4.1",
+    "tqdm==4.67.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

@@ -1,0 +1,55 @@
+# Operating-system and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Patient imaging data and local research workspaces
+DCI-MRI-*/
+files/
+datasets/
+train/
+train_*/
+test/
+test_*/
+raw/
+processed/
+meta.csv
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.mhd
+
+# Model artifacts and generated results
+experiments/
+checkpoints/
+outputs/
+runs/
+*.model
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Private working documents
+*.docx
+*.pdf
+
+# The public data folder contains documentation and a synthetic schema only
+data/*
+!data/README.md
+!data/metadata.example.csv
